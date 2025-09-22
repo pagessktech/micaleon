@@ -1,0 +1,1865 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 
+    ================================================================================
+    GUÍA DE CONFIGURACIÓN Y VARIABLES A REEMPLAZAR
+    ================================================================================
+    Autor: Gemini AI (con rol de Sr. Frontend Developer & UI/UX Designer)
+    Fecha: 22 de septiembre de 2025
+
+    **Instrucciones:**
+    1. Reemplaza los valores de las variables en los comentarios que indican "REEMPLAZAR".
+    2. Sube las imágenes a tu hosting y actualiza las rutas en el HTML.
+    3. Configura los endpoints de tu API para el formulario de contacto.
+    4. Inserta tus scripts de Analytics y Consent Manager.
+
+    **Variables Principales a Reemplazar:**
+    - [NOMBRE_NUTRICIONISTA]: "Mica León"
+    - [URL_SITIO_WEB]: "https://www.dominio-nutricionista.com"
+    - [URL_IMAGEN_OG]: "https://www.dominio-nutricionista.com/assets/og-image.jpg" (Tamaño recomendado: 1200x630px)
+    - [URL_WHATSAPP]: "https://wa.me/5491138997873?text=Hola!%20Quisiera%20pedir%20un%20turno."
+    - [URL_LINKTREE]: "https://linktr.ee/micaleon.nutricion"
+    - [URL_INSTAGRAM]: "https://www.instagram.com/nutricion.micaleon"
+    - [URL_TIENDA]: "https://micaleon.mitiendanube.com/"
+    - [EMAIL_CONTACTO]: "contacto@dominio-nutricionista.com"
+    - [TELEFONO_CONTACTO]: "+54 9 11 3899-7873"
+    - [DIRECCION_CONSULTORIO]: "Av. del Libertador 1234, Núñez, CABA, Argentina"
+    - [API_ENDPOINT_LEAD_MAGNET]: "/api/subscribe-lead-magnet"
+    ================================================================================
+    -->
+
+    <!-- SEO & Metadatos Esenciales -->
+    <title>Mica León — Nutrición Funcional & Deportiva | Consultas Online y Presenciales</title>
+    <meta name="description" content="Transforma tu salud con Mica León, Lic. en Nutrición. Planes personalizados en nutrición funcional, deportiva y salud femenina. Consultas online y presenciales.">
+    <meta name="keywords" content="nutricionista, nutrición funcional, nutrición deportiva, salud femenina, consulta online, buenos aires, antropometría, adaptógenos">
+    <meta name="author" content="Mica León">
+    <link rel="canonical" href="[URL_SITIO_WEB]">
+    <!-- <link rel="alternate" hreflang="en" href="[URL_SITIO_WEB]/en"> -->
+
+    <!-- Open Graph (para Redes Sociales - Facebook, LinkedIn, etc.) -->
+    <meta property="og:title" content="Mica León — Nutrición Funcional & Deportiva">
+    <meta property="og:description" content="Planes personalizados para transformar tu salud desde la raíz. Especialista en nutrición funcional, deportiva y salud hormonal.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="[URL_SITIO_WEB]">
+    <meta property="og:image" content="[URL_IMAGEN_OG]">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="es_AR">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Mica León — Nutrición Funcional & Deportiva">
+    <meta name="twitter:description" content="Planes personalizados para transformar tu salud desde la raíz. Especialista en nutrición funcional, deportiva y salud hormonal.">
+    <meta name="twitter:image" content="[URL_IMAGEN_OG]">
+    
+    <!-- Favicon (Generar desde realfavicongenerator.net y reemplazar estos archivos) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    <meta name="msapplication-TileColor" content="#406050">
+    <meta name="theme-color" content="#E0E0E0">
+
+    <!-- Preconnect para optimizar carga de fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- JSON-LD Schema.org para Rich Snippets -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Mica León",
+          "jobTitle": "Licenciada en Nutrición",
+          "url": "[URL_SITIO_WEB]",
+          "image": "[URL_SITIO_WEB]/assets/mica-leon-profesional.jpg",
+          "sameAs": [
+            "https://www.instagram.com/nutricion.micaleon",
+            "[URL_LINKTREE]"
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Universidad de Buenos Aires" 
+          },
+          "knowsAbout": ["Nutrición Funcional", "Nutrición Deportiva", "Salud Hormonal", "Antropometría"]
+        },
+        {
+          "@type": "LocalBusiness",
+          "name": "Consultorio Mica León - Nutrición",
+          "image": "[URL_SITIO_WEB]/assets/logo.svg",
+          "telephone": "+5491138997873",
+          "email": "[EMAIL_CONTACTO]",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "[DIRECCION_CONSULTORIO]",
+            "addressLocality": "Buenos Aires",
+            "addressRegion": "CABA",
+            "postalCode": "C1429",
+            "addressCountry": "AR"
+          },
+          "url": "[URL_SITIO_WEB]",
+          "priceRange": "$$",
+          "openingHoursSpecification": [
+            {
+              "@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "19:00"
+            }
+          ],
+          "servesCuisine": "Nutrición Personalizada",
+          "areaServed": {
+            "@type": "Country",
+            "name": "Argentina"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- Estilos CSS en el <head> para optimizar renderizado -->
+    <style>
+      /* ============================================
+      CSS - ESTILOS PRINCIPALES
+      ============================================
+      */
+      
+      /* 1. Tokens de Diseño y Reseteo */
+      :root {
+        --color-primary: #406050;
+        --color-primary-2: #506050;
+        --color-accent: #E0F0F0;
+        --color-neutral: #F7F5F2; /* Crema/fondo ligeramente más cálido */
+        --color-ink: #101010;
+        --color-white: #FFFFFF;
+        --color-success: #28a745;
+        --color-error: #dc3545;
+        
+        --radius: 14px;
+        --radius-sm: 8px;
+        --shadow-soft: 0 8px 30px rgba(16, 16, 16, 0.12);
+        --shadow-medium: 0 4px 12px rgba(16, 16, 16, 0.1);
+        --shadow-hard: 0 2px 6px rgba(16, 16, 16, 0.15);
+
+        --ff-heading: 'Playfair Display', serif;
+        --ff-body: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        
+        --transition-fast: 0.2s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        --transition-medium: 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+
+        /* Espaciado */
+        --sp-1: 0.25rem; /* 4px */
+        --sp-2: 0.5rem;  /* 8px */
+        --sp-3: 0.75rem; /* 12px */
+        --sp-4: 1rem;    /* 16px */
+        --sp-5: 1.25rem; /* 20px */
+        --sp-6: 1.5rem;  /* 24px */
+        --sp-8: 2rem;    /* 32px */
+        --sp-10: 2.5rem; /* 40px */
+        --sp-12: 3rem;   /* 48px */
+        --sp-16: 4rem;   /* 64px */
+        --sp-24: 6rem;   /* 96px */
+      }
+
+      *, *::before, *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-size: 16px;
+      }
+
+      body {
+        font-family: var(--ff-body);
+        background-color: var(--color-neutral);
+        color: var(--color-ink);
+        line-height: 1.6;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        overflow-x: hidden;
+      }
+      
+      body.modal-open {
+        overflow: hidden;
+      }
+
+      /* 2. Utilidades Generales */
+      .container {
+        width: 100%;
+        max-width: 1200px;
+        margin-left: auto;
+        margin-right: auto;
+        padding-left: var(--sp-6);
+        padding-right: var(--sp-6);
+      }
+      
+      section {
+        padding-top: var(--sp-16);
+        padding-bottom: var(--sp-16);
+      }
+
+      img, picture, video, canvas, svg {
+        display: block;
+        max-width: 100%;
+      }
+      
+      h1, h2, h3, h4 {
+        font-family: var(--ff-heading);
+        font-weight: 700;
+        line-height: 1.1;
+        letter-spacing: 0.5px;
+        color: var(--color-primary);
+      }
+
+      h1 { font-size: clamp(2.25rem, 5vw, 3.5rem); } /* 36px a 56px */
+      h2 { font-size: clamp(1.75rem, 4vw, 2.5rem); } /* 28px a 40px */
+      h3 { font-size: clamp(1.25rem, 3vw, 1.75rem); } /* 20px a 28px */
+      
+      p { margin-bottom: var(--sp-4); }
+
+      a {
+        color: var(--color-primary);
+        text-decoration: none;
+        transition: color var(--transition-fast);
+      }
+      a:hover { color: var(--color-primary-2); }
+
+      .btn {
+        display: inline-block;
+        padding: var(--sp-3) var(--sp-6);
+        border: 2px solid transparent;
+        border-radius: var(--radius);
+        font-family: var(--ff-body);
+        font-weight: 500;
+        font-size: 1rem;
+        cursor: pointer;
+        text-align: center;
+        transition: transform var(--transition-fast), box-shadow var(--transition-fast), background-color var(--transition-fast), color var(--transition-fast);
+      }
+      .btn:hover {
+        transform: translateY(-4px);
+        box-shadow: var(--shadow-medium);
+      }
+      .btn-primary {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+      }
+      .btn-primary:hover {
+        background-color: var(--color-primary-2);
+      }
+      .btn-secondary {
+        background-color: transparent;
+        color: var(--color-primary);
+        border-color: var(--color-primary);
+      }
+      .btn-secondary:hover {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+      }
+
+      .sr-only {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border-width: 0;
+      }
+      
+      /* Animaciones con Intersection Observer */
+      .animate-on-scroll {
+        opacity: 0;
+        transform: translateY(30px);
+        transition: opacity var(--transition-medium), transform var(--transition-medium);
+      }
+      .animate-on-scroll.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .animate-on-scroll {
+          transition: none;
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      /* 3. Header y Navegación */
+      .main-header {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        z-index: 1000;
+        padding: var(--sp-4) 0;
+        background-color: rgba(247, 245, 242, 0.8);
+        backdrop-filter: blur(10px);
+        -webkit-backdrop-filter: blur(10px);
+        transition: box-shadow var(--transition-fast), padding var(--transition-fast);
+      }
+      .main-header.scrolled {
+        box-shadow: var(--shadow-medium);
+        padding: var(--sp-2) 0;
+      }
+      .header-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        font-family: var(--ff-heading);
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: var(--color-ink);
+      }
+      .main-nav {
+        display: none;
+      }
+      .nav-links {
+        list-style: none;
+        display: flex;
+        gap: var(--sp-8);
+      }
+      .nav-links a {
+        font-weight: 500;
+        padding: var(--sp-2) 0;
+        position: relative;
+        color: var(--color-ink);
+      }
+      .nav-links a::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: var(--color-primary);
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform var(--transition-fast);
+      }
+      .nav-links a:hover::after {
+        transform: scaleX(1);
+        transform-origin: left;
+      }
+      .header-cta {
+        display: none;
+      }
+      .mobile-menu-toggle {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+        z-index: 1001;
+      }
+      .icon-menu, .icon-close {
+        width: 28px;
+        height: 28px;
+        stroke: var(--color-primary);
+      }
+      .icon-close { display: none; }
+      
+      /* Navegación móvil */
+      .mobile-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100vh;
+        background-color: var(--color-neutral);
+        transform: translateX(100%);
+        transition: transform 0.3s ease-in-out;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .mobile-nav.is-open {
+        transform: translateX(0);
+      }
+      .mobile-nav .nav-links {
+        flex-direction: column;
+        text-align: center;
+        gap: var(--sp-10);
+      }
+       .mobile-nav .nav-links a {
+        font-size: 1.5rem;
+       }
+
+
+      /* 4. Sección Hero */
+      #hero {
+        padding-top: 120px; /* Espacio para el header fijo */
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+      }
+      .hero-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--sp-12);
+        align-items: center;
+      }
+      .hero-text {
+        text-align: center;
+      }
+      .hero-text .subhead {
+        font-size: 1.125rem;
+        max-width: 600px;
+        margin: var(--sp-6) auto;
+        color: var(--color-primary-2);
+      }
+      .hero-ctas {
+        display: flex;
+        justify-content: center;
+        gap: var(--sp-4);
+        flex-wrap: wrap;
+        margin-top: var(--sp-8);
+      }
+      .hero-mosaic {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 200px);
+        gap: var(--sp-4);
+        perspective: 1000px;
+      }
+      .mosaic-tile {
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-soft);
+        transition: transform var(--transition-medium);
+      }
+      .mosaic-tile:hover {
+        transform: translateZ(20px);
+      }
+      .mosaic-tile img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-medium);
+      }
+      .mosaic-tile:hover img {
+        transform: scale(1.05);
+      }
+      .mosaic-tile .overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(to top, rgba(16, 16, 16, 0.7) 0%, rgba(16, 16, 16, 0) 60%);
+        display: flex;
+        align-items: flex-end;
+        padding: var(--sp-4);
+        color: var(--color-white);
+        opacity: 0;
+        transition: opacity var(--transition-medium);
+      }
+      .mosaic-tile:hover .overlay {
+        opacity: 1;
+      }
+      .mosaic-tile:nth-child(1) {
+        grid-column: 1 / 2;
+        grid-row: 1 / 3;
+      }
+      .mosaic-tile:nth-child(2) {
+        grid-column: 2 / 3;
+        grid-row: 1 / 2;
+      }
+      .mosaic-tile:nth-child(3) {
+        grid-column: 2 / 3;
+        grid-row: 2 / 3;
+        background-color: var(--color-accent);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: var(--sp-4);
+        font-weight: 500;
+        font-size: 0.9rem;
+      }
+      .mosaic-tile h4 {
+        color: var(--color-primary);
+        font-family: var(--ff-body);
+        font-size: 1.1rem;
+        margin-bottom: var(--sp-2);
+      }
+
+      /* 5. Sección Sobre Mí */
+      #about {
+        background-color: var(--color-white);
+      }
+      .about-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--sp-12);
+        align-items: center;
+      }
+      .about-image {
+        position: relative;
+        width: 280px;
+        height: 280px;
+        margin: 0 auto;
+      }
+      .about-image img {
+        border-radius: 50%;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border: 8px solid var(--color-accent);
+      }
+      .about-text .section-title {
+        text-align: center;
+      }
+      .credentials {
+        font-weight: 500;
+        color: var(--color-primary-2);
+        margin: var(--sp-6) 0;
+      }
+      .about-badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: var(--sp-4);
+        justify-content: center;
+        margin-top: var(--sp-8);
+      }
+      .badge {
+        display: flex;
+        align-items: center;
+        gap: var(--sp-2);
+        background-color: var(--color-accent);
+        padding: var(--sp-2) var(--sp-4);
+        border-radius: var(--radius-sm);
+        font-weight: 500;
+        font-size: 0.9rem;
+      }
+      .badge svg {
+        width: 20px;
+        height: 20px;
+        stroke: var(--color-primary);
+      }
+
+      /* 6. Sección Servicios */
+      .section-title {
+        text-align: center;
+        margin-bottom: var(--sp-12);
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--sp-8);
+      }
+      .service-card {
+        background-color: var(--color-white);
+        border-radius: var(--radius);
+        padding: var(--sp-8);
+        text-align: center;
+        box-shadow: var(--shadow-medium);
+        transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+      }
+      .service-card:hover {
+        transform: translateY(-8px);
+        box-shadow: var(--shadow-soft);
+      }
+      .service-card .icon {
+        display: inline-block;
+        background-color: var(--color-accent);
+        padding: var(--sp-4);
+        border-radius: 50%;
+        margin-bottom: var(--sp-6);
+      }
+      .service-card .icon svg {
+        width: 32px;
+        height: 32px;
+        stroke: var(--color-primary);
+      }
+      .service-card h3 {
+        margin-bottom: var(--sp-4);
+        font-family: var(--ff-body);
+        font-weight: 700;
+        font-size: 1.25rem;
+      }
+      .service-card p {
+        margin-bottom: var(--sp-6);
+        min-height: 50px; /* Para alinear botones */
+      }
+
+      /* 7. Sección Beneficios */
+      #benefits {
+        background-color: var(--color-accent);
+      }
+      .benefits-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: var(--sp-8);
+      }
+      .benefit-item {
+        text-align: center;
+      }
+      .benefit-item .icon {
+        margin-bottom: var(--sp-4);
+      }
+       .benefit-item .icon svg {
+        width: 48px;
+        height: 48px;
+        stroke: var(--color-primary);
+        margin: 0 auto;
+      }
+      .benefit-item h3 {
+        font-size: 1.1rem;
+        font-family: var(--ff-body);
+        font-weight: 700;
+      }
+
+      /* 8. Sección Testimonios */
+      .testimonial-carousel {
+        position: relative;
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .testimonial-slider {
+        display: flex;
+        overflow: hidden;
+      }
+      .testimonial-slide {
+        flex: 0 0 100%;
+        padding: var(--sp-8);
+        background-color: var(--color-white);
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-medium);
+        text-align: center;
+        transition: opacity 0.5s, transform 0.5s;
+        opacity: 0;
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+      }
+       .testimonial-slide.active {
+        opacity: 1;
+        position: relative;
+       }
+      .testimonial-slide blockquote {
+        font-size: 1.25rem;
+        font-style: italic;
+        margin-bottom: var(--sp-6);
+        border: none;
+      }
+      .testimonial-author {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: var(--sp-4);
+      }
+      .testimonial-author img {
+        width: 60px;
+        height: 60px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .author-info cite {
+        font-style: normal;
+        font-weight: 700;
+        display: block;
+      }
+      .author-info span {
+        font-size: 0.9rem;
+        color: var(--color-primary-2);
+      }
+      .carousel-controls {
+        display: flex;
+        justify-content: center;
+        gap: var(--sp-4);
+        margin-top: var(--sp-6);
+      }
+      .carousel-btn {
+        background-color: var(--color-accent);
+        border: none;
+        border-radius: 50%;
+        width: 44px;
+        height: 44px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: background-color var(--transition-fast);
+      }
+      .carousel-btn:hover {
+        background-color: var(--color-primary);
+      }
+      .carousel-btn svg {
+        width: 24px;
+        height: 24px;
+        stroke: var(--color-primary);
+        transition: stroke var(--transition-fast);
+      }
+      .carousel-btn:hover svg {
+        stroke: var(--color-white);
+      }
+      .carousel-dots {
+        display: flex;
+        justify-content: center;
+        gap: var(--sp-3);
+        margin-top: var(--sp-4);
+      }
+      .dot {
+        width: 10px;
+        height: 10px;
+        border-radius: 50%;
+        background-color: var(--color-accent);
+        border: none;
+        cursor: pointer;
+        transition: background-color var(--transition-fast);
+      }
+      .dot.active {
+        background-color: var(--color-primary);
+      }
+
+      /* 9. Sección Tienda */
+      #shop {
+        background-color: var(--color-white);
+      }
+      .shop-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 350px));
+        gap: var(--sp-6);
+        justify-content: center;
+      }
+      .shop-card {
+        display: block;
+        position: relative;
+        overflow: hidden;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow-medium);
+        transition: box-shadow var(--transition-fast), transform var(--transition-fast);
+        aspect-ratio: 1 / 1;
+      }
+      .shop-card:hover {
+        box-shadow: var(--shadow-soft);
+        transform: translateY(-6px);
+      }
+      .shop-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform var(--transition-medium), filter var(--transition-medium);
+      }
+      .shop-card:hover img {
+        transform: scale(1.05);
+        filter: brightness(0.7);
+      }
+      .shop-card h3 {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: var(--color-white);
+        text-align: center;
+        width: 100%;
+        padding: var(--sp-4);
+        font-size: 2rem;
+        font-family: var(--ff-heading);
+        font-weight: 700;
+        text-shadow: 2px 2px 8px rgba(0,0,0,0.6);
+        pointer-events: none;
+        margin: 0;
+        transition: letter-spacing var(--transition-medium);
+      }
+      .shop-card:hover h3 {
+        letter-spacing: 1px;
+      }
+      
+      .shop-cta {
+        text-align: center;
+        margin-top: var(--sp-8);
+      }
+      
+      /* 10. Sección FAQ */
+      .faq-accordion {
+        max-width: 800px;
+        margin: 0 auto;
+      }
+      .faq-item {
+        border-bottom: 1px solid var(--color-accent);
+      }
+      .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        padding: var(--sp-6) 0;
+        text-align: left;
+        font-size: 1.1rem;
+        font-weight: 500;
+        cursor: pointer;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: var(--sp-4);
+      }
+      .faq-question:hover {
+        color: var(--color-primary);
+      }
+      .faq-icon {
+        transition: transform var(--transition-fast);
+        flex-shrink: 0;
+      }
+      .faq-item[open] .faq-icon {
+        transform: rotate(45deg);
+      }
+      .faq-answer {
+        overflow: hidden;
+        max-height: 0;
+        transition: max-height 0.3s ease-out, padding 0.3s ease-out;
+      }
+      .faq-answer p {
+        padding-bottom: var(--sp-6);
+      }
+      .faq-item[open] .faq-answer {
+        max-height: 300px; /* Ajustar si el contenido es más largo */
+      }
+      
+      /* 11. Sección CTA Final */
+      #final-cta {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        text-align: center;
+      }
+      #final-cta h2 {
+        color: var(--color-white);
+        margin-bottom: var(--sp-6);
+      }
+      #final-cta .btn {
+        background-color: var(--color-white);
+        color: var(--color-primary);
+        font-size: 1.1rem;
+        padding: var(--sp-4) var(--sp-8);
+      }
+      #final-cta .btn:hover {
+        background-color: var(--color-accent);
+        color: var(--color-primary);
+      }
+      
+      /* 12. Footer */
+      .main-footer {
+        background-color: var(--color-primary-2);
+        color: var(--color-neutral);
+        padding: var(--sp-12) 0;
+      }
+      .footer-content {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: var(--sp-10);
+        text-align: center;
+      }
+      .footer-col h4 {
+        color: var(--color-white);
+        margin-bottom: var(--sp-4);
+        font-size: 1.2rem;
+      }
+      .footer-col ul {
+        list-style: none;
+      }
+      .footer-col ul li {
+        margin-bottom: var(--sp-2);
+      }
+      .footer-col a {
+        color: var(--color-accent);
+      }
+      .footer-col a:hover {
+        color: var(--color-white);
+        text-decoration: underline;
+      }
+      .social-links {
+        display: flex;
+        justify-content: center;
+        gap: var(--sp-6);
+        margin-top: var(--sp-4);
+      }
+      .social-links a svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--color-accent);
+        transition: fill var(--transition-fast), transform var(--transition-fast);
+      }
+      .social-links a:hover svg {
+        fill: var(--color-white);
+        transform: scale(1.1);
+      }
+      .footer-bottom {
+        border-top: 1px solid var(--color-primary);
+        padding-top: var(--sp-6);
+        margin-top: var(--sp-10);
+        text-align: center;
+        font-size: 0.9rem;
+        color: var(--color-accent);
+      }
+
+      /* 13. Componentes Flotantes y Modales */
+      .floating-cta {
+        position: fixed;
+        bottom: var(--sp-6);
+        right: var(--sp-6);
+        z-index: 999;
+        display: none; /* Se muestra con JS */
+      }
+      .floating-cta .btn {
+        border-radius: 50px;
+        box-shadow: var(--shadow-hard);
+        padding: var(--sp-4) var(--sp-6);
+      }
+      
+      .floating-socials {
+        position: fixed;
+        bottom: var(--sp-6);
+        left: var(--sp-6);
+        z-index: 998;
+        display: flex;
+        flex-direction: row;
+        gap: var(--sp-4);
+      }
+      .floating-socials a {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 50px;
+        height: 50px;
+        background-color: var(--color-white);
+        border-radius: 50%;
+        box-shadow: var(--shadow-hard);
+        transition: transform var(--transition-fast), background-color var(--transition-fast);
+      }
+      .floating-socials a:hover {
+        transform: scale(1.1);
+        background-color: var(--color-accent);
+      }
+      .floating-socials svg {
+        width: 28px;
+        height: 28px;
+        fill: var(--color-primary);
+      }
+
+      .modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(16, 16, 16, 0.7);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        z-index: 2000;
+        opacity: 0;
+        visibility: hidden;
+        transition: opacity var(--transition-fast), visibility var(--transition-fast);
+      }
+      .modal.is-open {
+        opacity: 1;
+        visibility: visible;
+      }
+      .modal-content {
+        background-color: var(--color-white);
+        padding: var(--sp-4);
+        border-radius: var(--radius);
+        position: relative;
+        width: 90%;
+        max-width: 800px;
+        max-height: 90vh;
+        overflow-y: auto;
+        transform: scale(0.95);
+        transition: transform var(--transition-fast);
+      }
+      .modal.is-open .modal-content {
+        transform: scale(1);
+      }
+      .modal-close {
+        position: absolute;
+        top: var(--sp-4);
+        right: var(--sp-4);
+        background: none;
+        border: none;
+        cursor: pointer;
+      }
+      .modal-close svg {
+        width: 24px;
+        height: 24px;
+        stroke: var(--color-ink);
+      }
+      .calendly-embed {
+        position: relative;
+        padding-bottom: 120%; /* Ajustar para mantener el aspect ratio */
+        height: 0;
+        overflow: hidden;
+      }
+      .calendly-embed iframe {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+      }
+
+      /* Formulario de Lead Magnet */
+      #lead-form {
+        display: flex;
+        flex-direction: column;
+        gap: var(--sp-4);
+        max-width: 400px;
+        margin: var(--sp-8) auto 0;
+      }
+      .form-group {
+        display: flex;
+        flex-direction: column;
+      }
+      .form-group input {
+        padding: var(--sp-3);
+        border: 1px solid var(--color-accent);
+        border-radius: var(--radius-sm);
+        font-size: 1rem;
+        font-family: var(--ff-body);
+      }
+      .form-group input:focus {
+        outline: none;
+        border-color: var(--color-primary);
+        box-shadow: 0 0 0 2px var(--color-accent);
+      }
+      .form-message {
+        margin-top: var(--sp-4);
+        padding: var(--sp-3);
+        border-radius: var(--radius-sm);
+        display: none;
+      }
+      .form-message.success {
+        background-color: var(--color-success);
+        color: var(--color-white);
+      }
+      .form-message.error {
+        background-color: var(--color-error);
+        color: var(--color-white);
+      }
+      .honeypot {
+        position: absolute;
+        left: -5000px;
+      }
+
+      /* 14. Preloader */
+      #preloader {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: var(--color-neutral);
+        z-index: 9999;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        transition: opacity 0.75s ease, visibility 0.75s ease;
+      }
+      #preloader.preloader-hidden {
+        opacity: 0;
+        visibility: hidden;
+      }
+      .preloader-content {
+        text-align: center;
+      }
+      .preloader-logo {
+        font-family: var(--ff-heading);
+        font-size: clamp(1.2rem, 4vw, 1.5rem);
+        color: var(--color-primary);
+        margin-bottom: var(--sp-6);
+        padding: 0 var(--sp-4);
+      }
+      .loading-bar-container {
+        width: 250px;
+        height: 4px;
+        background-color: var(--color-accent);
+        border-radius: 2px;
+        overflow: hidden;
+        margin: 0 auto;
+      }
+      .loading-bar {
+        width: 100%;
+        height: 100%;
+        background-color: var(--color-primary);
+        border-radius: 2px;
+        transform: scaleX(0);
+        transform-origin: left;
+        animation: loading-animation 3.5s ease-out forwards;
+      }
+      @keyframes loading-animation {
+        from { transform: scaleX(0); }
+        to { transform: scaleX(1); }
+      }
+      
+      /* 15. Media Queries (Mobile-First) */
+      @media (min-width: 768px) {
+        .container {
+          padding-left: var(--sp-8);
+          padding-right: var(--sp-8);
+        }
+        
+        .hero-content {
+          grid-template-columns: 1fr;
+          text-align: center;
+        }
+        .hero-text {
+          text-align: center;
+        }
+        .hero-text .subhead {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        .hero-ctas {
+          justify-content: center;
+        }
+
+        .about-content {
+          grid-template-columns: 280px 1fr;
+          gap: var(--sp-16);
+        }
+        .about-text .section-title {
+          text-align: left;
+        }
+         .about-badges {
+          justify-content: flex-start;
+        }
+
+        .services-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        
+        .footer-content {
+          grid-template-columns: repeat(2, 1fr);
+          text-align: left;
+        }
+        .footer-col ul { text-align: left; }
+        .social-links { justify-content: flex-start; }
+      }
+
+      @media (min-width: 1024px) {
+        :root {
+          font-size: 17px;
+        }
+
+        .mobile-menu-toggle { display: none; }
+        .main-nav { display: block; }
+        .header-cta { display: block; }
+        .floating-cta { display: none !important; }
+
+        .hero-mosaic {
+          grid-template-rows: repeat(2, 250px);
+        }
+
+        .services-grid {
+          grid-template-columns: repeat(3, 1fr);
+        }
+
+        .footer-content {
+          grid-template-columns: repeat(4, 1fr);
+        }
+        
+        .floating-socials {
+            top: 50%;
+            left: var(--sp-6);
+            bottom: auto;
+            transform: translateY(-50%);
+            flex-direction: column;
+        }
+      }
+    </style>
+</head>
+<body>
+
+    <!-- ========================================
+    PRELOADER
+    ========================================= -->
+    <div id="preloader">
+        <div class="preloader-content">
+            <div class="preloader-logo">Mica León | Nutrición para la salud y el deporte</div>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================
+    HEADER
+    ========================================= -->
+    <header class="main-header" id="main-header">
+        <div class="container header-container">
+            <a href="#hero" class="logo">Mica León</a>
+            
+            <nav class="main-nav" aria-label="Navegación principal">
+                <ul class="nav-links">
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#shop">Tienda</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#footer">Contacto</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-cta">
+                <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20pedir%20un%20turno." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pedir turno</a>
+            </div>
+
+            <button class="mobile-menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobile-nav">
+                <svg class="icon-menu" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+                <svg class="icon-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                </svg>
+            </button>
+        </div>
+        
+        <!-- Menú móvil -->
+        <div class="mobile-nav" id="mobile-nav" aria-hidden="true">
+            <nav aria-label="Navegación móvil">
+                <ul class="nav-links">
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#about">Sobre mí</a></li>
+                    <li><a href="#shop">Tienda</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="#footer">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========================================
+        SECCIÓN HERO
+        ========================================= -->
+        <section id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text animate-on-scroll">
+                        <!-- Variante A de H1 (usar una y comentar la otra) -->
+                        <h1>Nutrición funcional para transformar tu salud desde la raíz.</h1>
+                        <!-- Variante B de H1: <h1>Recuperá energía, salud y rendimiento con un plan nutricional personalizado.</h1> -->
+                        
+                        <p class="subhead">Soy Mica León, Lic. en Nutrición. Consultas online y presenciales. Programas centrados en síntomas, rendimiento y salud hormonal.</p>
+                        
+                        <div class="hero-ctas">
+                            <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20pedir%20un%20turno." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pedir turno</a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========================================
+        SECCIÓN SOBRE MÍ
+        ========================================= -->
+        <section id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-image animate-on-scroll">
+                        <!-- REEMPLAZAR: Foto profesional circular. Fondo neutro. Tamaño recomendado: 800x800px. -->
+                        <img src="https://placehold.co/800x800/E0E0E0/406050?text=Mica+León" alt="Foto de perfil de Mica León, nutricionista.">
+                    </div>
+                    <div class="about-text animate-on-scroll" style="transition-delay: 0.2s;">
+                        <h2 class="section-title">Mi misión es darte las herramientas para que tomes el control de tu salud.</h2>
+                        <p>Creo en una nutrición sin dogmas, basada en evidencia científica y adaptada 100% a tu estilo de vida, tus objetivos y tu historia clínica. Juntos, vamos a ir a la raíz de tus síntomas para lograr un bienestar sostenible.</p>
+                        <p class="credentials">
+                            <strong>Lic. en Nutrición (UBA)</strong><br>
+                            Antropometrista ISAK Nivel 2<br>
+                            Especialista en Nutrición Deportiva y Funcional
+                        </p>
+                        <div class="about-badges">
+                            <div class="badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.5-6.027M12 21a9.004 9.004 0 01-8.5-6.027M12 21V3m0 18c-3.14 0-6.027-1.25-8.1-3.328M3 9.328a9.004 9.004 0 0115.1-5.353M3 9.328a9.004 9.004 0 0015.1 5.353" /></svg>
+                                <span>Consultas Online</span>
+                            </div>
+                            <div class="badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" /><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" /></svg>
+                                <span>Presencial en Núñez</span>
+                            </div>
+                            <div class="badge">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 21v-7.5A2.25 2.25 0 0011.25 11.25H10.5a2.25 2.25 0 00-2.25 2.25V21M3 3h18M5.25 3v18m13.5-18v18M9 6.75h6.375a.75.75 0 01.75.75v3.375a.75.75 0 01-.75.75H9a.75.75 0 01-.75-.75V7.5a.75.75 0 01.75-.75z" /></svg>
+                                <span>Tienda de Adaptógenos</span>
+                            </div>
+                        </div>
+                        <a href="#services" class="btn btn-secondary" style="margin-top: 2rem;">Conocé mi enfoque</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+        SECCIÓN SERVICIOS
+        ========================================= -->
+        <section id="services">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Planes diseñados para vos</h2>
+                <div class="services-grid">
+                    <!-- Servicio 1 -->
+                    <div class="service-card animate-on-scroll">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" /></svg>
+                        </div>
+                        <h3>Consulta Inicial + Plan</h3>
+                        <p>Una evaluación completa de 90 minutos para crear tu plan de alimentación personalizado desde cero.</p>
+                        <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20consultar%20sobre%20la%20Consulta%20Inicial." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pedir turno</a>
+                    </div>
+                    <!-- Servicio 2 -->
+                    <div class="service-card animate-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" /></svg>
+                        </div>
+                        <h3>Seguimiento y Ajustes</h3>
+                        <p>Consultas de 45 minutos para evaluar tu progreso, ajustar macros y resolver todas tus dudas.</p>
+                        <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20consultar%20sobre%20los%20planes%20de%20seguimiento." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ver planes</a>
+                    </div>
+                    <!-- Servicio 3 -->
+                    <div class="service-card animate-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="icon">
+                           <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M21 8.25c0-2.485-2.099-4.5-4.688-4.5-1.935 0-3.597 1.126-4.312 2.733-.715-1.607-2.377-2.733-4.313-2.733C5.1 3.75 3 5.765 3 8.25c0 7.22 9 12 9 12s9-4.78 9-12z" /></svg>
+                        </div>
+                        <h3>Salud Femenina y Hormonal</h3>
+                        <p>Enfoque especializado en SOP, endometriosis, ciclo menstrual y fertilidad a través de la nutrición.</p>
+                        <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20consultar%20sobre%20el%20plan%20de%20Salud%20Femenina." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Saber más</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========================================
+        SECCIÓN BENEFICIOS
+        ========================================= -->
+        <section id="benefits">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Un enfoque integral para resultados reales</h2>
+                <div class="benefits-grid">
+                    <div class="benefit-item animate-on-scroll">
+                        <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M4.5 10.5L12 3m0 0l7.5 7.5M12 3v18" /></svg></div>
+                        <h3>Tratamiento desde la raíz</h3>
+                        <p>No solo aliviamos síntomas, buscamos y tratamos la causa de tus desbalances.</p>
+                    </div>
+                    <div class="benefit-item animate-on-scroll" style="transition-delay: 0.1s;">
+                        <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" /></svg></div>
+                        <h3>Planes con macros calculados</h3>
+                        <p>Precisión total en tus requerimientos para optimizar tu rendimiento y composición corporal.</p>
+                    </div>
+                    <div class="benefit-item animate-on-scroll" style="transition-delay: 0.2s;">
+                        <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v17.25m0 0c-1.472 0-2.882.265-4.185.75M12 20.25c1.472 0 2.882.265 4.185.75M18.75 20.25c.621 0 1.22-.058 1.797-.168M5.25 20.25c-.621 0-1.22-.058-1.797-.168M15 6.75l-3 3m0 0l-3-3m3 3v11.25m6.75-16.5l-3 3m0 0l-3-3m3 3V4.5" /></svg></div>
+                        <h3>Antropometría ISAK N2</h3>
+                        <p>Mediciones corporales exactas para un seguimiento detallado de tu progreso físico.</p>
+                    </div>
+                     <div class="benefit-item animate-on-scroll" style="transition-delay: 0.3s;">
+                        <div class="icon"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6.75 7.5l3 2.25-3 2.25m4.5 0h3m-9 8.25h13.5A2.25 2.25 0 0021 18V6a2.25 2.25 0 00-2.25-2.25H5.25A2.25 2.25 0 003 6v12a2.25 2.25 0 002.25 2.25z" /></svg></div>
+                        <h3>Flexibilidad Total</h3>
+                        <p>Consultas online desde cualquier parte del mundo o presenciales en nuestro consultorio.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+        SECCIÓN TESTIMONIOS
+        ========================================= -->
+        <section id="testimonials">
+            <div class="container animate-on-scroll">
+                <h2 class="section-title">Lo que dicen mis pacientes</h2>
+                <div class="testimonial-carousel">
+                    <div class="testimonial-slider">
+                        <!-- Slide 1 -->
+                        <div class="testimonial-slide active" data-index="0">
+                            <blockquote>"Nunca pensé que podía comer tan rico y variado mientras bajaba de peso. Mica me enseñó a relacionarme mejor con la comida y los resultados son increíbles."</blockquote>
+                            <div class="testimonial-author">
+                                <!-- REEMPLAZAR: Foto del paciente. Tamaño recomendado: 120x120px. -->
+                                <img src="https://placehold.co/120x120/E0F0F0/101010?text=S" alt="Foto de Sofía G.">
+                                <div class="author-info">
+                                    <cite>Sofía G.</cite>
+                                    <span>-8kg / + Energía</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 2 -->
+                        <div class="testimonial-slide" data-index="1">
+                            <blockquote>"Como deportista, la precisión en mi plan nutricional fue clave. Mejoré mi rendimiento y recuperación. El seguimiento con antropometría es un antes y un después."</blockquote>
+                            <div class="testimonial-author">
+                                <!-- REEMPLAZAR: Foto del paciente. Tamaño recomendado: 120x120px. -->
+                                <img src="https://placehold.co/120x120/406050/FFFFFF?text=M" alt="Foto de Martín L.">
+                                <div class="author-info">
+                                    <cite>Martín L.</cite>
+                                    <span>-5% Grasa Corporal</span>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Slide 3 -->
+                        <div class="testimonial-slide" data-index="2">
+                           <blockquote>"Después de años con problemas digestivos, el enfoque funcional de Mica me cambió la vida. Entendí qué me hacía mal y aprendí a nutrirme para sentirme bien."</blockquote>
+                            <div class="testimonial-author">
+                                <!-- REEMPLAZAR: Foto del paciente. Tamaño recomendado: 120x120px. -->
+                                <img src="https://placehold.co/120x120/506050/E0E0E0?text=J" alt="Foto de Julia R.">
+                                <div class="author-info">
+                                    <cite>Julia R.</cite>
+                                    <span>+ Bienestar Digestivo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="carousel-controls">
+                        <button class="carousel-btn prev" aria-label="Testimonio anterior">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" /></svg>
+                        </button>
+                        <button class="carousel-btn next" aria-label="Siguiente testimonio">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" /></svg>
+                        </button>
+                    </div>
+                     <div class="carousel-dots"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+        SECCIÓN TIENDA
+        ========================================= -->
+        <section id="shop">
+            <div class="container">
+                <h2 class="section-title animate-on-scroll">Visitá mi Tienda Online</h2>
+                <div class="shop-grid">
+                    <!-- REEMPLAZAR: Enlace a categoría específica y la imagen correspondiente. Tamaño recomendado: 800x800px. -->
+                    <a href="https://micaleon.mitiendanube.com/" target="_blank" rel="noopener noreferrer" class="shop-card animate-on-scroll">
+                        <img src="https://placehold.co/800x800/406050/FFFFFF?text=Adaptógenos" alt="Categoría de adaptógenos en la tienda" loading="lazy">
+                        <h3>Adaptógenos</h3>
+                    </a>
+                    <!-- REEMPLAZAR: Enlace a categoría específica y la imagen correspondiente. -->
+                    <a href="https://micaleon.mitiendanube.com/" target="_blank" rel="noopener noreferrer" class="shop-card animate-on-scroll" style="transition-delay: 0.2s;">
+                        <img src="https://placehold.co/800x800/506050/E0E0E0?text=Suplementos" alt="Categoría de suplementos en la tienda" loading="lazy">
+                        <h3>Suplementos</h3>
+                    </a>
+                </div>
+                <div class="shop-cta animate-on-scroll">
+                    <a href="https://micaleon.mitiendanube.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Ir a la Tienda</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+        SECCIÓN PREGUNTAS FRECUENTES (FAQ)
+        ========================================= -->
+        <section id="faq">
+            <div class="container animate-on-scroll">
+                <h2 class="section-title">Preguntas Frecuentes</h2>
+                <div class="faq-accordion">
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Cuánto dura la primera consulta?</span>
+                            <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>La consulta inicial tiene una duración de 75 a 90 minutos. En este tiempo realizamos una anamnesis completa, evaluamos tus estudios de laboratorio, definimos objetivos y, si es presencial, hacemos la antropometría.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Trabajás con obras sociales o prepagas?</span>
+                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>No trabajo de forma directa, pero emito factura para que puedas solicitar el reintegro en tu obra social o prepaga, según la cobertura de tu plan.</p>
+                        </div>
+                    </details>
+                    <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Cómo recibo el plan de alimentación?</span>
+                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Recibirás tu plan personalizado en formato PDF a través de email o WhatsApp dentro de las 72 horas hábiles posteriores a la consulta, junto con material de apoyo, recetas y guías prácticas.</p>
+                        </div>
+                    </details>
+                     <details class="faq-item">
+                        <summary class="faq-question">
+                            <span>¿Qué necesito para una consulta online?</span>
+                             <svg class="faq-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" /></svg>
+                        </summary>
+                        <div class="faq-answer">
+                            <p>Solo necesitas una conexión a internet estable y un dispositivo (computadora, tablet o celular) para la videollamada. Si tenés estudios de laboratorio recientes, te pediré que me los envíes previamente.</p>
+                        </div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================================
+        SECCIÓN CTA FINAL Y LEAD MAGNET
+        ========================================= -->
+        <section id="final-cta">
+            <div class="container animate-on-scroll">
+                <h2>¿Lista para empezar tu transformación?</h2>
+                <p>Agenda tu consulta inicial y demos el primer paso hacia tu mejor versión. Cupos limitados.</p>
+                <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20agendar%20una%20consulta." target="_blank" rel="noopener noreferrer" class="btn">Agendar mi consulta ahora</a>
+                
+            </div>
+        </section>
+
+    </main>
+    
+    <!-- ========================================
+    FOOTER
+    ========================================= -->
+    <footer id="footer" class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h4>Mica León</h4>
+                    <p>Nutrición funcional para transformar tu salud desde la raíz.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/nutricion.micaleon" target="_blank" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.644-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg>
+                        </a>
+                        <a href="[URL_LINKTREE]" target="_blank" aria-label="Linktree">
+                           <svg viewBox="0 0 24 24"><path d="M21.22,2.41H2.78A.37.37,0,0,0,2.41,2.78V21.22a.37.37,0,0,0,.37.37H21.22a.37.37,0,0,0,.37-.37V2.78A.37.37,0,0,0,21.22,2.41ZM8,18.3H5.2V8.2H8Zm-1.4-11.4A1.68,1.68,0,0,1,5.2,5.2a1.68,1.68,0,0,1,0,3.4,1.68,1.68,0,0,1,1.4-1.7ZM18.8,18.3H16.1V13.4a1.8,1.8,0,0,0-3.6,0v4.9H9.8V8.2h2.7v1.2a2.9,2.9,0,0,1,2.6-1.5c2.8,0,3.7,1.8,3.7,4.3Z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#about">Sobre mí</a></li>
+                        <li><a href="#testimonials">Testimonios</a></li>
+                        <li><a href="#faq">FAQs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Tienda</h4>
+                    <ul>
+                        <li><a href="[URL_TIENDA]" target="_blank">Adaptógenos</a></li>
+                        <li><a href="[URL_TIENDA]" target="_blank">Suplementos</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li><a href="https://wa.me/5491138997873?text=Hola!%20Vengo%20de%20tu%20sitio%20web." target="_blank" rel="noopener noreferrer">+54 9 11 3899-7873</a></li>
+                        <li><a href="https://www.instagram.com/nutricion.micaleon" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="copyright-year"></span> Mica León. Todos los derechos reservados.</p>
+                <p>
+                    <a href="/aviso-legal">Aviso Legal</a> | <a href="/politica-de-privacidad">Política de Privacidad</a> | <a href="/terminos-y-condiciones">Términos y Condiciones</a>
+                </p>
+                <p style="font-size: 0.8rem; opacity: 0.7; margin-top: 1rem;">
+                    Este sitio web es para fines informativos y no reemplaza la consulta médica profesional.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- ========================================
+    COMPONENTES FLOTANTES Y MODALES
+    ========================================= -->
+    <!-- Botón flotante para móvil -->
+    <div class="floating-cta">
+        <a href="https://wa.me/5491138997873?text=Hola!%20Quisiera%20pedir%20un%20turno." target="_blank" rel="noopener noreferrer" class="btn btn-primary">Pedir turno</a>
+    </div>
+
+    <!-- Botones sociales flotantes para desktop -->
+    <div class="floating-socials">
+        <a href="https://www.instagram.com/nutricion.micaleon" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.85s-.011 3.584-.069 4.85c-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07s-3.584-.012-4.85-.07c-3.252-.148-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.85s.011-3.584.069-4.85c.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.644-.069 4.85-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948s.014 3.667.072 4.947c.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072s3.667-.014 4.947-.072c4.358-.2 6.78-2.618 6.98-6.98.059-1.281.073-1.689.073-4.948s-.014-3.667-.072-4.947c-.2-4.358-2.618-6.78-6.98-6.98-1.281-.059-1.689-.073-4.948-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44 1.441-.645 1.441-1.44-.645-1.44-1.441-1.44z"/></svg>
+        </a>
+        <a href="https://wa.me/5491138997873?text=Hola!%20Vengo%20de%20tu%20sitio%20web." target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zM12.04 20.12c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31c-.82-1.31-1.26-2.83-1.26-4.38 0-4.54 3.7-8.24 8.24-8.24 2.2 0 4.27.86 5.82 2.42s2.41 3.63 2.41 5.83c.02 4.54-3.68 8.23-8.22 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.12-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.02-1.24-.75-.66-1.25-1.48-1.4-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43s-.56-1.34-.76-1.84c-.2-.48-.41-.42-.56-.42h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.88 2.4 1 2.56.12.17 1.73 2.63 4.2 3.72.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.07-.12-.23-.19-.48-.31z"/></svg>
+        </a>
+    </div>
+
+    <!-- Modal para Calendly y Galería -->
+    <div class="modal" id="main-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-overlay" tabindex="-1" data-micromodal-close>
+            <div class="modal-content" role="document">
+                <button class="modal-close" aria-label="Cerrar modal" data-micromodal-close>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" /></svg>
+                </button>
+                <div id="modal-content-container">
+                    <!-- Contenido dinámico aquí -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- ========================================
+    JAVASCRIPT
+    ========================================= -->
+    <script>
+    // Se ejecuta tan pronto como el script es parseado
+    const preloader = document.getElementById('preloader');
+    if (preloader) {
+        // Ocultar el preloader cuando toda la página (imágenes, etc.) esté cargada
+        window.addEventListener('load', () => {
+            preloader.classList.add('preloader-hidden');
+            preloader.addEventListener('transitionend', () => {
+                preloader.remove(); // Elimina el preloader del DOM
+            });
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+
+        // 1. Lógica del Header (navegación móvil y sticky)
+        const header = document.getElementById('main-header');
+        const menuToggle = document.querySelector('.mobile-menu-toggle');
+        const mobileNav = document.getElementById('mobile-nav');
+        const navLinks = document.querySelectorAll('.mobile-nav .nav-links a');
+        
+        if (header) {
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+        }
+
+        if (menuToggle && mobileNav) {
+            menuToggle.addEventListener('click', () => {
+                const isOpen = mobileNav.classList.toggle('is-open');
+                menuToggle.setAttribute('aria-expanded', isOpen);
+                document.body.classList.toggle('modal-open', isOpen);
+                
+                // Cambiar ícono
+                menuToggle.querySelector('.icon-menu').style.display = isOpen ? 'none' : 'block';
+                menuToggle.querySelector('.icon-close').style.display = isOpen ? 'block' : 'none';
+            });
+
+            // Cerrar menú al hacer click en un enlace
+            navLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileNav.classList.remove('is-open');
+                    menuToggle.setAttribute('aria-expanded', 'false');
+                    document.body.classList.remove('modal-open');
+                    menuToggle.querySelector('.icon-menu').style.display = 'block';
+                    menuToggle.querySelector('.icon-close').style.display = 'none';
+                });
+            });
+        }
+        
+        // 2. Animaciones al hacer scroll (Intersection Observer)
+        const animatedElements = document.querySelectorAll('.animate-on-scroll');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+        animatedElements.forEach(el => observer.observe(el));
+        
+        // 3. Botón flotante (CTA)
+        const floatingCTA = document.querySelector('.floating-cta');
+        if (floatingCTA) {
+            const heroSection = document.getElementById('hero');
+            const showAt = heroSection ? heroSection.offsetHeight / 2 : 300;
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > showAt) {
+                    floatingCTA.style.display = 'block';
+                } else {
+                    floatingCTA.style.display = 'none';
+                }
+            });
+        }
+
+        // 4. Lógica del carrusel de testimonios
+        const slider = document.querySelector('.testimonial-slider');
+        if (slider) {
+            const slides = slider.querySelectorAll('.testimonial-slide');
+            const prevBtn = document.querySelector('.carousel-btn.prev');
+            const nextBtn = document.querySelector('.carousel-btn.next');
+            const dotsContainer = document.querySelector('.carousel-dots');
+            let currentIndex = 0;
+
+            const goToSlide = (index) => {
+                if (!slides[index]) return;
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                currentIndex = index;
+            };
+
+            // Crear dots
+            slides.forEach((_, i) => {
+                const dot = document.createElement('button');
+                dot.classList.add('dot');
+                dot.setAttribute('aria-label', `Ir al testimonio ${i + 1}`);
+                if (i === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => goToSlide(i));
+                dotsContainer.appendChild(dot);
+            });
+            const dots = dotsContainer.querySelectorAll('.dot');
+            
+            if(nextBtn && prevBtn) {
+                nextBtn.addEventListener('click', () => {
+                    const nextIndex = (currentIndex + 1) % slides.length;
+                    goToSlide(nextIndex);
+                });
+                prevBtn.addEventListener('click', () => {
+                    const prevIndex = (currentIndex - 1 + slides.length) % slides.length;
+                    goToSlide(prevIndex);
+                });
+            }
+        }
+
+        // 5. Lógica del acordeón de FAQs
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const summary = item.querySelector('summary');
+            const answer = item.querySelector('.faq-answer');
+
+            summary.addEventListener('click', (e) => {
+                e.preventDefault();
+                if (item.hasAttribute('open')) {
+                    item.removeAttribute('open');
+                } else {
+                    faqItems.forEach(otherItem => otherItem.removeAttribute('open'));
+                    item.setAttribute('open', '');
+                }
+            });
+        });
+
+        // 6. Lógica de Modales (Calendly y Galería)
+        const modal = document.getElementById('main-modal');
+        const modalContentContainer = document.getElementById('modal-content-container');
+        const closeModalButtons = modal.querySelectorAll('[data-micromodal-close]');
+        
+        const openModal = (content) => {
+            modalContentContainer.innerHTML = content;
+            modal.classList.add('is-open');
+            document.body.classList.add('modal-open');
+            modal.setAttribute('aria-hidden', 'false');
+        };
+
+        const closeModal = () => {
+            modal.classList.remove('is-open');
+            document.body.classList.remove('modal-open');
+            modal.setAttribute('aria-hidden', 'true');
+            modalContentContainer.innerHTML = '';
+        };
+
+        // Abrir modal de Galería de Resultados
+        const resultCards = document.querySelectorAll('.result-card');
+        resultCards.forEach(card => {
+            card.addEventListener('click', () => {
+                const content = card.dataset.modalContent;
+                if (content) {
+                    openModal(content);
+                }
+            });
+        });
+
+        // Cerrar modales
+        closeModalButtons.forEach(btn => btn.addEventListener('click', closeModal));
+        modal.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-overlay')) {
+                closeModal();
+            }
+        });
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && modal.classList.contains('is-open')) {
+                closeModal();
+            }
+        });
+
+        // 7. Lógica del formulario de Lead Magnet (ELIMINADA)
+        
+        // 8. Copyright dinámico en el footer
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+    });
+    </script>
+    
+    <!-- 
+    ================================================================================
+    NOTAS DE PRODUCCIÓN Y DESPLIEGUE
+    ================================================================================
+    1. Analytics y Consentimiento:
+       - Pega tu script de Google Analytics 4 o Plausible aquí.
+       - Implementa un banner de consentimiento de cookies (ej. Cookiebot, Osano)
+         para cumplir con GDPR/CCPA.
+
+    2. Optimización de Imágenes:
+       - Comprime todas las imágenes (ej. con TinyPNG).
+       - Convierte a formato WebP para mejor compresión y calidad.
+       - Usa el tag <picture> para servir diferentes formatos:
+         <picture>
+           <source srcset="image.webp" type="image/webp">
+           <img src="image.jpg" alt="...">
+         </picture>
+
+    3. Minificación y Bundling:
+       - En un entorno de producción, es recomendable minificar el CSS y JS
+         para reducir el tamaño del archivo. Herramientas como "terser" para JS
+         y "csso" para CSS pueden automatizar esto.
+
+    4. Configuración del Servidor:
+       - Habilita la compresión GZIP o Brotli en tu servidor.
+       - Configura headers de caché para assets estáticos.
+       - Sirve imágenes y assets desde una CDN (Content Delivery Network) para
+         acelerar la carga global.
+
+    5. Archivos `robots.txt` y `sitemap.xml`:
+       - Crea un archivo `robots.txt` en la raíz de tu sitio:
+         User-agent: *
+         Allow: /
+         Sitemap: [URL_SITIO_WEB]/sitemap.xml
+
+       - Crea un `sitemap.xml` para ayudar a los motores de búsqueda:
+         <?xml version="1.0" encoding="UTF-8"?>
+         <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+           <url>
+             <loc>[URL_SITIO_WEB]/</loc>
+             <lastmod>2025-09-22</lastmod>
+             <priority>1.00</priority>
+           </url>
+           ... (otras páginas si las hubiera)
+         </urlset>
+    ================================================================================
+    -->
+    
+</body>
+</html>
+
+
+
+
+
+
+
